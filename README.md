@@ -1,10 +1,6 @@
-﻿# IA Cultivada Framework
+[![arckhe-ia-cultivada-framework — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# IA Cultivada Framework
 
 Framework operacional para implementar IA cultivada nos seus projetos.
 
@@ -15,24 +11,24 @@ O modelo e a semente. O sistema de cultivo esta ao redor dela.
 ## O ciclo
 
 ```
-execucao â†’ avaliacao â†’ feedback â†’ ajuste â†’ nova execucao
+execucao → avaliacao → feedback → ajuste → nova execucao
 ```
 
 Detalhado:
 
 ```
 Objetivo
-  â†“
+  ↓
 Agente executa
-  â†“
+  ↓
 Resultado
-  â†“
+  ↓
 Avaliacao (scorecard, observabilidade)
-  â†“
+  ↓
 Feedback (diario de falhas, revisao humana)
-  â†“
+  ↓
 Ajuste (memoria, skill, regra, contexto, ferramenta)
-  â†“
+  ↓
 Nova execucao (melhor)
 ```
 
@@ -40,12 +36,12 @@ Nova execucao (melhor)
 
 | Nivel | Nome | Descricao |
 |-------|------|-----------|
-| 1 | Executora | Prompt â†’ resposta. Sem memoria, sem avaliacao. |
+| 1 | Executora | Prompt → resposta. Sem memoria, sem avaliacao. |
 | 2 | Contextual | Memoria e contexto persistente. Personaliza, mas nao evolui. |
 | 3 | Agente | Objetivo + ferramentas + acao. Pode repetir erros. |
 | 4 | Cultivada | Execucao + avaliacao + feedback + ajuste + nova execucao. Evolui. |
 
-**Nem todo agente e cultivado. Memoria nao e aprendizado. A ferramenta nao e cultivada â€” a arquitetura e.**
+**Nem todo agente e cultivado. Memoria nao e aprendizado. A ferramenta nao e cultivada — a arquitetura e.**
 
 ## Estrutura do repo
 
@@ -80,10 +76,3 @@ guias/              Como cultivar em cada plataforma
 ## Frase central
 
 > O modelo pode ser o mesmo que o do concorrente. O jardim, nao.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
