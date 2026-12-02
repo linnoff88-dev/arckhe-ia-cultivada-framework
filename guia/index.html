@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-ia-cultivada-framework — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-ia-cultivada-framework</h1><p>Framework operacional para implementar IA cultivada nos seus projetos.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-ia-cultivada-framework — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/)</p>
+<h1>IA Cultivada Framework</h1>
+<p>Framework operacional para implementar IA cultivada nos seus projetos.</p>
+<p><strong>IA cultivada nao e um modelo novo. E uma maneira de construir sistemas com IA.</strong></p>
+<p>O modelo e a semente. O sistema de cultivo esta ao redor dela.</p>
+<h2>O ciclo</h2>
+<pre>
+execucao → avaliacao → feedback → ajuste → nova execucao
+</pre>
+<p>Detalhado:</p>
+<pre>
+Objetivo
+  ↓
+Agente executa
+  ↓
+Resultado
+  ↓
+Avaliacao (scorecard, observabilidade)
+  ↓
+Feedback (diario de falhas, revisao humana)
+  ↓
+Ajuste (memoria, skill, regra, contexto, ferramenta)
+  ↓
+Nova execucao (melhor)
+</pre>
+<h2>Quatro niveis de maturidade</h2>
+<table>
+<tr><th>Nivel</th><th>Nome</th><th>Descricao</th></tr>
+<tr><th>1</th><th>Executora</th><th>Prompt → resposta. Sem memoria, sem avaliacao.</th></tr>
+<tr><th>2</th><th>Contextual</th><th>Memoria e contexto persistente. Personaliza, mas nao evolui.</th></tr>
+<tr><th>3</th><th>Agente</th><th>Objetivo + ferramentas + acao. Pode repetir erros.</th></tr>
+<tr><th>4</th><th>Cultivada</th><th>Execucao + avaliacao + feedback + ajuste + nova execucao. Evolui.</th></tr>
+</table>
+<p><strong>Nem todo agente e cultivado. Memoria nao e aprendizado. A ferramenta nao e cultivada — a arquitetura e.</strong></p>
+<h2>Estrutura do repo</h2>
+<pre>
+templates/          Templates prontos pra copiar e usar
+  scorecard.md        Scorecard de agente
+  diario-falhas.md    Diario de falhas
+  observabilidade.md  Checklist de observabilidade
+  ficha-agente.md     Ficha do agente
+  autonomia-progressiva.md  Criterios de autonomia
+
+exemplos/           Casos praticos
+  caso-clinica.md     Caso completo do zero
+  mapa-sistemas-2026.md  Quem permite IA cultivada hoje
+
+guias/              Como cultivar em cada plataforma
+  claude-code.md      Claude Code (hooks, CLAUDE.md, skills, subagentes)
+  codex.md            OpenAI Codex (Agents API, Evals)
+  langgraph.md        LangGraph (memoria, human-in-the-loop)
+</pre>
+<h2>Como usar</h2>
+<p>1. Leia o caso da clinica em <code>exemplos/caso-clinica.md</code> pra entender o ciclo completo</p>
+<p>2. Copie os templates de <code>templates/</code> pro seu projeto</p>
+<p>3. Preencha a <code>ficha-agente.md</code> do seu agente</p>
+<p>4. Comece a registrar no <code>diario-falhas.md</code> e no <code>scorecard.md</code></p>
+<p>5. Use o checklist de <code>observabilidade.md</code> em cada execucao</p>
+<p>6. Siga os criterios de <code>autonomia-progressiva.md</code> pra aumentar autonomia</p>
+<p>7. Consulte o guia da sua plataforma em <code>guias/</code></p>
+<h2>Frase central</h2>
+<p>> O modelo pode ser o mesmo que o do concorrente. O jardim, nao.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-cultivada-framework">arckhe-ia-cultivada-framework</a></div>
+</body>
+</html>
