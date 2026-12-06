@@ -1,4 +1,4 @@
-[![arckhe-ia-cultivada-framework — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/)
+[![arckhe-ia-cultivada-framework — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-cultivada-framework/guia/)
 
 # IA Cultivada Framework
 
